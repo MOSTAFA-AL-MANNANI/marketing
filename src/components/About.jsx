@@ -27,20 +27,19 @@ export default function About() {
             <div className="space-y-4 text-lg text-gray-700 leading-relaxed">
               <p>
                 Je suis <strong>Ajabboune Abdelilah</strong>, spécialiste en Marketing Digital certifié par 
-                <strong> Gomycode</strong>. Passionné par l'univers digital, je maîtrise la création de 
+                <strong> Nouaceur WingsTech</strong>. Passionné par l'univers digital, je maîtrise la création de 
                 stratégies marketing performantes adaptées aux objectifs de chaque entreprise.
               </p>
               
               <p>
-                Mon expertise couvre la <strong>création de contenu</strong>, le <strong>design graphique</strong>, 
-                le <strong>montage vidéo</strong> et la prise de vue avec <strong>caméra</strong>. Je développe 
+                Mon expertise couvre la <strong>création de contenu</strong>. Je développe 
                 des campagnes publicitaires efficaces sur les plateformes sociales grâce à une 
                 <strong> stratégie ADS</strong> ciblée et optimisée.
               </p>
               
               <p>
-                Titulaire d'un <strong>Baccalauréat 2024</strong>, je poursuis actuellement mes études 
-                en <strong>Faculté de Gestion</strong> pour approfondir mes connaissances en management 
+                Titulaire d'un <strong>Baccalauréat science physique 2024</strong>, je poursuis actuellement mes études 
+                en <strong>Université Hassan II de Casablanca Gestion des Entreprises</strong> pour approfondir mes connaissances en management 
                 et stratégie d'entreprise.
               </p>
             </div>
@@ -50,10 +49,8 @@ export default function About() {
               {[
                 'Marketing Digital',
                 'Création de Contenu',
-                'Design Graphique',
-                'Montage Vidéo',
-                'Stratégie ADS',
-                'Photographie'
+                'ADS Manager',
+                
               ].map((skill) => (
                 <div key={skill} className="bg-white/80 backdrop-blur-sm rounded-lg p-3 shadow-md hover:shadow-lg transition-shadow duration-300">
                   <span className="text-gray-800 font-medium text-sm">{skill}</span>
@@ -84,14 +81,14 @@ export default function About() {
           <h3 className="text-2xl font-bold text-gray-900 mb-6 text-center">Certifications & Formation</h3>
           <div className="grid md:grid-cols-2 gap-6">
             <div className="bg-blue-50 rounded-xl p-6 hover:shadow-md transition-shadow duration-300">
-              <h4 className="font-bold text-blue-700 mb-2">Gomycode</h4>
-              <p className="text-gray-700">Certification en Marketing Digital</p>
-              <p className="text-sm text-gray-500 mt-2">Formation intensive en stratégies digitales</p>
+              <h4 className="font-bold text-blue-700 mb-2"> Certification en Marketing Digital</h4>
+              <p className="text-gray-700">Nouaceur WingsTech</p>
+              <p className="text-sm text-gray-500 mt-2">2025</p>
             </div>
             <div className="bg-green-50 rounded-xl p-6 hover:shadow-md transition-shadow duration-300">
-              <h4 className="font-bold text-green-700 mb-2">Faculté de Gestion</h4>
-              <p className="text-gray-700">Parcours Universitaire</p>
-              <p className="text-sm text-gray-500 mt-2">Baccalauréat 2024 - En cours</p>
+              <h4 className="font-bold text-green-700 mb-2">Gestion des Entreprises</h4>
+              <p className="text-gray-700">Université Hassan II de Casablanca</p>
+              <p className="text-sm text-gray-500 mt-2">2025 - En cours</p>
             </div>
           </div>
         </div>
